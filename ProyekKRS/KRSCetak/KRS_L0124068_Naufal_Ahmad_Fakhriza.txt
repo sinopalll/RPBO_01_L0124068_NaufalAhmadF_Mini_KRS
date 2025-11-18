@@ -1,0 +1,11 @@
+--- Kartu Rencana Studi ---
+NIM   : L0124068
+Nama  : Naufal Ahmad Fakhriza
+---------------------------
+Mata Kuliah yang Diambil:
+  [IF101] - Dasar Pemrograman (4 SKS)
+  [IF102] - Struktur Data (3 SKS)
+  [UM101] - Agama (2 SKS)
+  [IF103] - PBO (3 SKS)
+---------------------------
+Total SKS: 12
