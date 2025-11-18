@@ -6,7 +6,6 @@ import com.proyek.exception.SksPenuhException;
 import java.util.*;
 
 public class MainApp {
-
     // Database untuk menyimpan semua mahasiswa (username sebagai key)
     private static final Map<String, Mahasiswa> databaseMahasiswa = new HashMap<>();
     // Daftar mata kuliah tetap sama, bisa diakses semua
@@ -25,8 +24,8 @@ public class MainApp {
         // --- Persiapan Data (Dummy Data) ---
         mkTawaran.add(new MataKuliah("IF101", "Dasar Pemrograman", 4));
         mkTawaran.add(new MataKuliah("IF102", "Struktur Data", 3));
-        mkTawaran.add(new MataKuliah("UM101", "Agama", 2));
         mkTawaran.add(new MataKuliah("IF103", "PBO", 3));
+        mkTawaran.add(new MataKuliah("UM101", "Agama", 2));
 
         // Buat 1 object mahasiswa dengan username & password
         Mahasiswa mhs1 = new Mahasiswa("L0124068", "Naufal Ahmad Fakhriza", "sinopalll", "1234");
